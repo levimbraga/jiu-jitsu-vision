@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+
+# Data (keep only the README explaining where data lives)
+data/*
+!data/README.md
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Model weights and generated outputs
+*.pt
+*.pth
+*.onnx
+outputs/
+runs/
+
+# Secrets
+.env
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
