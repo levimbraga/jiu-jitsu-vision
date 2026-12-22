@@ -104,6 +104,12 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+On WSL or minimal Linux installs, OpenCV windows also need these system libraries:
+
+```bash
+sudo apt install libxcb-cursor0 libxcb-xinerama0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxkbcommon-x11-0 libgl1 libsm6 libice6
+```
+
 ## Author
 
 **Levi Maia Braga**, Computer Science student and Brazilian Jiu-Jitsu competitor.
